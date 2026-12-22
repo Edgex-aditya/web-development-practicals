@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>College Courses</h1>
+
+<div class="container">
+
+    <div class="course">
+        <h2>B.Tech</h2>
+        <p>Engineering and Technology Course.</p>
+        <a href="#">Read More</a>
+    </div>
+
+    <div class="course">
+        <h2>BCA</h2>
+        <p>Bachelor of Computer Applications.</p>
+        <a href="#">Read More</a>
+    </div>
+
+    <div class="course">
+        <h2>MCA</h2>
+        <p>Master of Computer Applications.</p>
+        <a href="#">Read More</a>
+    </div>
+
+</div>
+
+</body>
+</html>
